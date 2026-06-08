@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             DeviceHistorySeeder::class,
             DeviceAssignmentSeeder::class,
             DeviceMaintenanceSeeder::class,
+            DocumentationSeeder::class,
         ]);
     }
 }

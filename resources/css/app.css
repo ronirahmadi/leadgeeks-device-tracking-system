@@ -1,3 +1,177 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer components {
+    .prose-docs {
+        @apply text-slate-700 leading-relaxed;
+    }
+
+    .prose-docs .doc-article {
+        @apply space-y-8;
+    }
+
+    .prose-docs .doc-section {
+        @apply scroll-mt-24;
+    }
+
+    .prose-docs .doc-heading {
+        @apply mb-4 flex items-center gap-3 border-b border-slate-200 pb-3 text-xl font-semibold text-slate-900;
+    }
+
+    .prose-docs .doc-heading-icon {
+        @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-50 text-primary-600;
+        background-size: 1.1rem;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .prose-docs .doc-icon-purpose {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%232563eb' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'/%3E%3C/svg%3E");
+    }
+
+    .prose-docs .doc-icon-overview {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%232563eb' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M4 6h16M4 10h16M4 14h16M4 18h16'/%3E%3C/svg%3E");
+    }
+
+    .prose-docs .doc-icon-steps {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%232563eb' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4'/%3E%3C/svg%3E");
+    }
+
+    .prose-docs .doc-lead {
+        @apply text-base font-medium text-slate-800;
+    }
+
+    .prose-docs p {
+        @apply mb-3 last:mb-0;
+    }
+
+    .prose-docs strong,
+    .prose-docs .doc-path,
+    .prose-docs .doc-ui {
+        @apply font-semibold text-slate-900;
+    }
+
+    .prose-docs .doc-code {
+        @apply rounded bg-slate-100 px-1.5 py-0.5 font-mono text-sm text-primary-700;
+    }
+
+    .prose-docs .doc-steps {
+        @apply space-y-3 pl-0 list-none;
+    }
+
+    .prose-docs .doc-step {
+        @apply flex gap-4 rounded-xl border border-slate-200 bg-slate-50/80 p-4;
+    }
+
+    .prose-docs .doc-step-number {
+        @apply flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-600 text-sm font-bold text-white;
+    }
+
+    .prose-docs .doc-step-content {
+        @apply min-w-0 flex-1 pt-0.5;
+    }
+
+    .prose-docs .doc-callout {
+        @apply scroll-mt-24 rounded-xl border p-5;
+    }
+
+    .prose-docs .doc-callout-title {
+        @apply mb-3 text-sm font-semibold uppercase tracking-wide;
+    }
+
+    .prose-docs .doc-callout-warning {
+        @apply border-amber-200 bg-amber-50;
+    }
+
+    .prose-docs .doc-callout-warning .doc-callout-title {
+        @apply text-amber-900;
+    }
+
+    .prose-docs .doc-callout-info {
+        @apply border-sky-200 bg-sky-50;
+    }
+
+    .prose-docs .doc-callout-info .doc-callout-title {
+        @apply text-sky-900;
+    }
+
+    .prose-docs .doc-callout-success {
+        @apply border-emerald-200 bg-emerald-50;
+    }
+
+    .prose-docs .doc-callout-success .doc-callout-title {
+        @apply text-emerald-900;
+    }
+
+    .prose-docs .doc-callout-danger {
+        @apply border-red-200 bg-red-50;
+    }
+
+    .prose-docs .doc-callout-danger .doc-callout-title {
+        @apply text-red-900;
+    }
+
+    .prose-docs .doc-callout-help {
+        @apply border-violet-200 bg-violet-50;
+    }
+
+    .prose-docs .doc-callout-help .doc-callout-title {
+        @apply text-violet-900;
+    }
+
+    .prose-docs .doc-list {
+        @apply list-disc space-y-2 pl-5;
+    }
+
+    .prose-docs .doc-tags {
+        @apply flex flex-wrap gap-2;
+    }
+
+    .prose-docs .doc-tag {
+        @apply inline-flex rounded-full border border-sky-200 bg-white px-3 py-1 text-sm font-medium text-sky-800;
+    }
+
+    .prose-docs h1,
+    .prose-docs h2,
+    .prose-docs h3 {
+        @apply font-semibold text-slate-900;
+    }
+
+    .prose-docs h2:not(.doc-heading) {
+        @apply mb-3 mt-6 text-lg;
+    }
+
+    .prose-docs h3:not(.doc-callout-title) {
+        @apply mb-2 mt-4 text-base;
+    }
+
+    .prose-docs ul:not(.doc-list):not(.doc-steps) {
+        @apply mb-3 list-disc space-y-1 pl-5;
+    }
+
+    .prose-docs ol:not(.doc-steps) {
+        @apply mb-3 list-decimal space-y-1 pl-5;
+    }
+
+    .prose-docs table {
+        @apply mb-4 w-full border-collapse text-sm;
+    }
+
+    .prose-docs th,
+    .prose-docs td {
+        @apply border border-slate-200 px-3 py-2 text-left;
+    }
+
+    .prose-docs th {
+        @apply bg-slate-50 font-semibold;
+    }
+
+    .prose-docs blockquote {
+        @apply my-4 border-l-4 border-slate-300 pl-4 italic text-slate-600;
+    }
+
+    .prose-docs a {
+        @apply font-medium text-primary-600 underline-offset-2 hover:text-primary-700 hover:underline;
+    }
+}

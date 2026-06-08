@@ -49,6 +49,7 @@
                     @endforeach
                 </x-admin.card>
             @endif
+            <livewire:dashboard.documentation-overview :key="'documentation-overview'" />
         </div>
     </div>
 </div>

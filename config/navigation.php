@@ -38,6 +38,15 @@ return [
         ],
     ],
     [
+        'label' => 'System',
+        'icon' => 'book',
+        'children' => [
+            ['label' => 'Documentation', 'route' => 'documentation.index', 'permission' => SystemPermission::ViewDocumentation->value],
+            ['label' => 'FAQ', 'route' => 'faq.index', 'permission' => SystemPermission::ViewDocumentation->value],
+            ['label' => 'Release Notes', 'route' => 'release-notes.index', 'permission' => SystemPermission::ViewDocumentation->value],
+        ],
+    ],
+    [
         'label' => 'Administration',
         'icon' => 'cog',
         'children' => [

@@ -32,6 +32,13 @@ enum SystemPermission: string
     case ManageRoles = 'roles.manage';
     case ViewSettings = 'settings.view';
     case ManageSettings = 'settings.manage';
+    case ViewDocumentation = 'documentation.view';
+    case CreateDocumentation = 'documentation.create';
+    case EditDocumentation = 'documentation.edit';
+    case DeleteDocumentation = 'documentation.delete';
+    case PublishDocumentation = 'documentation.publish';
+    case ManageFaq = 'faq.manage';
+    case ManageReleaseNotes = 'release_notes.manage';
 
     /** @return list<string> */
     public static function all(): array

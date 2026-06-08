@@ -42,6 +42,7 @@ class RoleAndPermissionSeeder extends Seeder
                 SystemPermission::ViewDeviceHistory->value,
                 SystemPermission::ViewReports->value,
                 SystemPermission::ExportReports->value,
+                SystemPermission::ViewDocumentation->value,
             ],
             SystemRole::Employee->value => [
                 SystemPermission::ViewDashboard->value,
@@ -50,6 +51,7 @@ class RoleAndPermissionSeeder extends Seeder
                 SystemPermission::ViewAssignments->value,
                 SystemPermission::ViewMaintenance->value,
                 SystemPermission::ViewDeviceHistory->value,
+                SystemPermission::ViewDocumentation->value,
             ],
         ];
 
