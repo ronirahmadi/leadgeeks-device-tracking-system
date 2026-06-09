@@ -14,6 +14,16 @@ class UserSeeder extends Seeder
     {
         $users = [
             [
+                'employee_id' => 'EMP-1000',
+                'name' => 'Super Admin',
+                'email' => 'superadmin@leadgeeks.com',
+                'department' => 'IT',
+                'position' => 'Platform Owner',
+                'phone' => '+62-812-1000-0000',
+                'role' => UserRole::SuperAdmin,
+                'spatie_role' => 'super-admin',
+            ],
+            [
                 'employee_id' => 'EMP-1001',
                 'name' => 'Admin User',
                 'email' => 'admin@leadgeeks.com',
